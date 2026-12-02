@@ -1,23 +1,23 @@
 {
-  "maj": "02/12/2026 07:50",
-  "stock_machine": "02/12/2026 07:21:46",
+  "maj": "02/12/2026 08:05",
+  "stock_machine": "02/12/2026 07:52:43",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "CHORIZO",
-      "dispo": 4,
-      "bloquee": false,
+      "dispo": 0,
+      "bloquee": true,
       "vertes": 0,
-      "oranges": 4,
-      "rouges": 0
+      "oranges": 0,
+      "rouges": 4
     },
     {
       "nom": "ROYALE",
-      "dispo": 4,
-      "bloquee": false,
+      "dispo": 0,
+      "bloquee": true,
       "vertes": 0,
-      "oranges": 4,
-      "rouges": 0
+      "oranges": 0,
+      "rouges": 4
     },
     {
       "nom": "BURGER",
@@ -29,13 +29,17 @@
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 7,
-      "bloquee": false,
+      "dispo": 0,
+      "bloquee": true,
       "vertes": 2,
-      "oranges": 5,
-      "rouges": 0
+      "oranges": 0,
+      "rouges": 5
     }
   ],
-  "total": 15,
-  "alertes": []
+  "total": 0,
+  "alertes": [
+    "Colonne CHORIZO bloquée : 4 périmée(s), 0 pizza(s) invendable(s)",
+    "Colonne ROYALE bloquée : 4 périmée(s), 0 pizza(s) invendable(s)",
+    "Colonne MARGHERITA bloquée : 5 périmée(s), 2 pizza(s) invendable(s)"
+  ]
 }
