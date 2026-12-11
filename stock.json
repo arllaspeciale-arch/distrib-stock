@@ -1,29 +1,29 @@
 {
-  "maj": "11/12/2026 21:56",
-  "stock_machine": "11/12/2026 21:31:03",
+  "maj": "11/12/2026 22:11",
+  "stock_machine": "11/12/2026 21:52:00",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "CHORIZO",
-      "dispo": 1,
+      "dispo": 0,
       "bloquee": false,
-      "vertes": 1,
+      "vertes": 0,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "ROYALE",
-      "dispo": 1,
+      "dispo": 4,
       "bloquee": false,
-      "vertes": 1,
+      "vertes": 4,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "BURGER",
-      "dispo": 0,
+      "dispo": 6,
       "bloquee": false,
-      "vertes": 0,
+      "vertes": 6,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 7,
+  "total": 15,
   "alertes": []
 }
