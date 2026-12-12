@@ -1,13 +1,13 @@
 {
-  "maj": "12/12/2026 23:54",
-  "stock_machine": "12/12/2026 23:12:29",
+  "maj": "13/12/2026 00:09",
+  "stock_machine": "13/12/2026 00:01:34",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "KEBAB",
-      "dispo": 5,
+      "dispo": 3,
       "bloquee": false,
-      "vertes": 5,
+      "vertes": 3,
       "oranges": 0,
       "rouges": 0
     },
@@ -21,9 +21,9 @@
     },
     {
       "nom": "BURGER",
-      "dispo": 4,
+      "dispo": 3,
       "bloquee": false,
-      "vertes": 4,
+      "vertes": 3,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 22,
+  "total": 19,
   "alertes": []
 }
