@@ -1,41 +1,41 @@
 {
-  "maj": "12/12/2026 22:39",
-  "stock_machine": "12/12/2026 22:20:27",
+  "maj": "12/12/2026 22:54",
+  "stock_machine": "12/12/2026 22:41:46",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "KEBAB",
-      "dispo": 0,
+      "dispo": 5,
       "bloquee": false,
-      "vertes": 0,
+      "vertes": 5,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "ROYALE",
-      "dispo": 1,
+      "dispo": 7,
       "bloquee": false,
-      "vertes": 1,
+      "vertes": 7,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "BURGER",
-      "dispo": 0,
+      "dispo": 4,
       "bloquee": false,
-      "vertes": 0,
+      "vertes": 4,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 0,
+      "dispo": 6,
       "bloquee": false,
-      "vertes": 0,
+      "vertes": 6,
       "oranges": 0,
       "rouges": 0
     }
   ],
-  "total": 1,
+  "total": 22,
   "alertes": []
 }
