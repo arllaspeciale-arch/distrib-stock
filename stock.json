@@ -1,13 +1,13 @@
 {
-  "maj": "15/12/2026 23:47",
-  "stock_machine": "15/12/2026 23:26:42",
+  "maj": "16/12/2026 00:02",
+  "stock_machine": "15/12/2026 23:49:09",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "KEBAB",
-      "dispo": 5,
+      "dispo": 4,
       "bloquee": false,
-      "vertes": 5,
+      "vertes": 4,
       "oranges": 0,
       "rouges": 0
     },
@@ -15,8 +15,8 @@
       "nom": "ROYALE",
       "dispo": 2,
       "bloquee": false,
-      "vertes": 2,
-      "oranges": 0,
+      "vertes": 0,
+      "oranges": 2,
       "rouges": 0
     },
     {
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 12,
+  "total": 11,
   "alertes": []
 }
