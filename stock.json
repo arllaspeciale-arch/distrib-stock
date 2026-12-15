@@ -1,6 +1,6 @@
 {
-  "maj": "15/12/2026 21:45",
-  "stock_machine": "15/12/2026 21:08:17",
+  "maj": "15/12/2026 22:00",
+  "stock_machine": "15/12/2026 21:38:54",
   "porte": "Fermée",
   "pizzas": [
     {
@@ -13,9 +13,9 @@
     },
     {
       "nom": "ROYALE",
-      "dispo": 3,
+      "dispo": 2,
       "bloquee": false,
-      "vertes": 3,
+      "vertes": 2,
       "oranges": 0,
       "rouges": 0
     },
@@ -29,13 +29,13 @@
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 1,
+      "dispo": 0,
       "bloquee": false,
-      "vertes": 1,
+      "vertes": 0,
       "oranges": 0,
       "rouges": 0
     }
   ],
-  "total": 5,
+  "total": 3,
   "alertes": []
 }
