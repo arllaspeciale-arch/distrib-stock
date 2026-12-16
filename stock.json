@@ -1,13 +1,13 @@
 {
-  "maj": "16/12/2026 22:28",
-  "stock_machine": "16/12/2026 22:14:27",
+  "maj": "16/12/2026 22:43",
+  "stock_machine": "16/12/2026 22:22:42",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "KEBAB",
-      "dispo": 1,
+      "dispo": 0,
       "bloquee": false,
-      "vertes": 1,
+      "vertes": 0,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 9,
+  "total": 8,
   "alertes": []
 }
