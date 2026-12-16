@@ -1,6 +1,6 @@
 {
-  "maj": "16/12/2026 02:03",
-  "stock_machine": "16/12/2026 01:53:51",
+  "maj": "16/12/2026 02:18",
+  "stock_machine": "16/12/2026 02:08:13",
   "porte": "Fermée",
   "pizzas": [
     {
@@ -13,17 +13,17 @@
     },
     {
       "nom": "ROYALE",
-      "dispo": 1,
+      "dispo": 0,
       "bloquee": false,
       "vertes": 0,
-      "oranges": 1,
+      "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "BURGER",
-      "dispo": 5,
+      "dispo": 4,
       "bloquee": false,
-      "vertes": 5,
+      "vertes": 4,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 10,
+  "total": 8,
   "alertes": []
 }
