@@ -1,10 +1,10 @@
 {
-  "maj": "17/12/2026 21:10",
-  "stock_machine": "17/12/2026 21:02:54",
+  "maj": "17/12/2026 21:26",
+  "stock_machine": "17/12/2026 21:16:27",
   "porte": "Fermée",
   "pizzas": [
     {
-      "nom": "KEBAB",
+      "nom": "CHORIZO",
       "dispo": 0,
       "bloquee": false,
       "vertes": 0,
