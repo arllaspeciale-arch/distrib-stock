@@ -1,6 +1,6 @@
 {
-  "maj": "19/12/2026 06:15",
-  "stock_machine": "19/12/2026 05:58:30",
+  "maj": "19/12/2026 06:30",
+  "stock_machine": "19/12/2026 06:08:45",
   "porte": "Fermée",
   "pizzas": [
     {
@@ -29,13 +29,13 @@
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 5,
+      "dispo": 4,
       "bloquee": false,
-      "vertes": 5,
+      "vertes": 4,
       "oranges": 0,
       "rouges": 0
     }
   ],
-  "total": 11,
+  "total": 10,
   "alertes": []
 }
