@@ -1,6 +1,6 @@
 {
-  "maj": "21/12/2026 20:02",
-  "stock_machine": "21/12/2026 19:49:26",
+  "maj": "21/12/2026 20:17",
+  "stock_machine": "21/12/2026 20:07:55",
   "porte": "Fermée",
   "pizzas": [
     {
@@ -13,9 +13,9 @@
     },
     {
       "nom": "ROYALE",
-      "dispo": 4,
+      "dispo": 3,
       "bloquee": false,
-      "vertes": 4,
+      "vertes": 3,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 13,
+  "total": 12,
   "alertes": []
 }
