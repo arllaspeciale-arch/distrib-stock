@@ -1,15 +1,15 @@
 {
-  "maj": "21/12/2026 07:56",
-  "stock_machine": "21/12/2026 07:21:26",
+  "maj": "21/12/2026 08:11",
+  "stock_machine": "21/12/2026 07:52:04",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "CHORIZO",
-      "dispo": 3,
-      "bloquee": false,
+      "dispo": 0,
+      "bloquee": true,
       "vertes": 2,
-      "oranges": 1,
-      "rouges": 0
+      "oranges": 0,
+      "rouges": 1
     },
     {
       "nom": "ROYALE",
@@ -36,6 +36,8 @@
       "rouges": 0
     }
   ],
-  "total": 15,
-  "alertes": []
+  "total": 12,
+  "alertes": [
+    "Colonne CHORIZO bloquée : 1 périmée(s), 2 pizza(s) invendable(s)"
+  ]
 }
