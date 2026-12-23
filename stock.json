@@ -1,14 +1,14 @@
 {
-  "maj": "23/12/2026 05:21",
-  "stock_machine": "23/12/2026 04:56:14",
+  "maj": "23/12/2026 05:36",
+  "stock_machine": "23/12/2026 05:26:48",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "CHORIZO",
-      "dispo": 2,
+      "dispo": 0,
       "bloquee": false,
       "vertes": 0,
-      "oranges": 2,
+      "oranges": 0,
       "rouges": 0
     },
     {
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 4,
+  "total": 2,
   "alertes": []
 }
