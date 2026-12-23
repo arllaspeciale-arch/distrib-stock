@@ -1,43 +1,41 @@
 {
-  "maj": "23/12/2026 18:28",
-  "stock_machine": "23/12/2026 17:56:16",
-  "porte": "Ouverte",
+  "maj": "23/12/2026 18:43",
+  "stock_machine": "23/12/2026 18:32:00",
+  "porte": "Fermée",
   "pizzas": [
     {
       "nom": "CHORIZO",
-      "dispo": 0,
+      "dispo": 9,
       "bloquee": false,
-      "vertes": 0,
+      "vertes": 9,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "ROYALE",
-      "dispo": 1,
+      "dispo": 0,
       "bloquee": false,
-      "vertes": 1,
+      "vertes": 0,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "BURGER",
-      "dispo": 0,
+      "dispo": 16,
       "bloquee": false,
-      "vertes": 0,
+      "vertes": 16,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "MARGHERITA",
       "dispo": 0,
-      "bloquee": true,
+      "bloquee": false,
       "vertes": 0,
       "oranges": 0,
-      "rouges": 1
+      "rouges": 0
     }
   ],
-  "total": 1,
-  "alertes": [
-    "Colonne MARGHERITA bloquée : 1 périmée(s), 0 pizza(s) invendable(s)"
-  ]
+  "total": 25,
+  "alertes": []
 }
