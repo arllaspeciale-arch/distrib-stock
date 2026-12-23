@@ -1,6 +1,6 @@
 {
-  "maj": "23/12/2026 07:52",
-  "stock_machine": "23/12/2026 07:21:22",
+  "maj": "23/12/2026 08:07",
+  "stock_machine": "23/12/2026 07:51:59",
   "porte": "Fermée",
   "pizzas": [
     {
@@ -29,13 +29,15 @@
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 1,
-      "bloquee": false,
+      "dispo": 0,
+      "bloquee": true,
       "vertes": 0,
-      "oranges": 1,
-      "rouges": 0
+      "oranges": 0,
+      "rouges": 1
     }
   ],
-  "total": 2,
-  "alertes": []
+  "total": 1,
+  "alertes": [
+    "Colonne MARGHERITA bloquée : 1 périmée(s), 0 pizza(s) invendable(s)"
+  ]
 }
