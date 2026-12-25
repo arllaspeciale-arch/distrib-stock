@@ -1,6 +1,6 @@
 {
-  "maj": "25/12/2026 20:55",
-  "stock_machine": "25/12/2026 20:21:13",
+  "maj": "25/12/2026 21:10",
+  "stock_machine": "25/12/2026 20:53:50",
   "porte": "Fermée",
   "pizzas": [
     {
@@ -21,9 +21,9 @@
     },
     {
       "nom": "BURGER",
-      "dispo": 10,
+      "dispo": 9,
       "bloquee": false,
-      "vertes": 10,
+      "vertes": 9,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 50,
+  "total": 49,
   "alertes": []
 }
