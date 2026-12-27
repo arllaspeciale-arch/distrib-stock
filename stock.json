@@ -1,6 +1,6 @@
 {
-  "maj": "27/12/2026 20:05",
-  "stock_machine": "27/12/2026 19:48:33",
+  "maj": "27/12/2026 20:20",
+  "stock_machine": "27/12/2026 20:00:56",
   "porte": "Fermée",
   "pizzas": [
     {
@@ -13,29 +13,29 @@
     },
     {
       "nom": "ROYALE",
-      "dispo": 14,
+      "dispo": 13,
       "bloquee": false,
-      "vertes": 14,
+      "vertes": 13,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "BURGER",
-      "dispo": 5,
+      "dispo": 4,
       "bloquee": false,
-      "vertes": 5,
+      "vertes": 4,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 10,
+      "dispo": 7,
       "bloquee": false,
-      "vertes": 10,
+      "vertes": 7,
       "oranges": 0,
       "rouges": 0
     }
   ],
-  "total": 40,
+  "total": 35,
   "alertes": []
 }
