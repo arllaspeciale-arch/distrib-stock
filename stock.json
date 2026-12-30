@@ -1,7 +1,7 @@
 {
-  "maj": "30/12/2026 22:45",
-  "stock_machine": "30/12/2026 22:06:26",
-  "porte": "Fermée",
+  "maj": "30/12/2026 23:00",
+  "stock_machine": "30/12/2026 22:49:17",
+  "porte": "Ouverte",
   "pizzas": [
     {
       "nom": "JAMBON",
@@ -21,9 +21,9 @@
     },
     {
       "nom": "BURGER",
-      "dispo": 3,
+      "dispo": 1,
       "bloquee": false,
-      "vertes": 3,
+      "vertes": 1,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 19,
+  "total": 17,
   "alertes": []
 }
