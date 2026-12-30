@@ -1,10 +1,10 @@
 {
-  "maj": "30/12/2026 20:28",
-  "stock_machine": "30/12/2026 20:09:02",
+  "maj": "30/12/2026 20:43",
+  "stock_machine": "30/12/2026 20:31:40",
   "porte": "Fermée",
   "pizzas": [
     {
-      "nom": "CHORIZO",
+      "nom": "JAMBON",
       "dispo": 0,
       "bloquee": false,
       "vertes": 0,
@@ -12,7 +12,7 @@
       "rouges": 0
     },
     {
-      "nom": "ROYALE",
+      "nom": "KEBAB",
       "dispo": 0,
       "bloquee": false,
       "vertes": 0,
