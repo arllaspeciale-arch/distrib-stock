@@ -1,13 +1,13 @@
 {
-  "maj": "31/12/2026 18:55",
-  "stock_machine": "31/12/2026 18:24:32",
+  "maj": "31/12/2026 19:10",
+  "stock_machine": "31/12/2026 18:57:06",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "JAMBON",
-      "dispo": 14,
+      "dispo": 13,
       "bloquee": false,
-      "vertes": 14,
+      "vertes": 13,
       "oranges": 0,
       "rouges": 0
     },
@@ -21,21 +21,21 @@
     },
     {
       "nom": "BURGER",
-      "dispo": 11,
+      "dispo": 10,
       "bloquee": false,
-      "vertes": 11,
+      "vertes": 10,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 18,
+      "dispo": 17,
       "bloquee": false,
-      "vertes": 18,
+      "vertes": 17,
       "oranges": 0,
       "rouges": 0
     }
   ],
-  "total": 51,
+  "total": 48,
   "alertes": []
 }
