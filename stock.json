@@ -1,13 +1,13 @@
 {
-  "maj": "01/01/2027 04:00",
-  "stock_machine": "01/01/2027 03:48:04",
+  "maj": "01/01/2027 04:15",
+  "stock_machine": "01/01/2027 03:54:16",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "JAMBON",
-      "dispo": 10,
+      "dispo": 9,
       "bloquee": false,
-      "vertes": 10,
+      "vertes": 9,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 38,
+  "total": 37,
   "alertes": []
 }
