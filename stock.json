@@ -1,13 +1,13 @@
 {
-  "maj": "01/01/2027 19:23",
-  "stock_machine": "01/01/2027 19:01:47",
+  "maj": "01/01/2027 19:38",
+  "stock_machine": "01/01/2027 19:16:04",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "JAMBON",
-      "dispo": 8,
+      "dispo": 7,
       "bloquee": false,
-      "vertes": 8,
+      "vertes": 7,
       "oranges": 0,
       "rouges": 0
     },
@@ -29,13 +29,13 @@
     },
     {
       "nom": "MARGHERITA",
-      "dispo": 15,
+      "dispo": 14,
       "bloquee": false,
-      "vertes": 15,
+      "vertes": 14,
       "oranges": 0,
       "rouges": 0
     }
   ],
-  "total": 34,
+  "total": 32,
   "alertes": []
 }
