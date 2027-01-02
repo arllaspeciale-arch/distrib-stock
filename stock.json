@@ -1,21 +1,21 @@
 {
-  "maj": "02/01/2027 01:48",
-  "stock_machine": "02/01/2027 01:23:37",
+  "maj": "02/01/2027 02:03",
+  "stock_machine": "02/01/2027 01:52:10",
   "porte": "Fermée",
   "pizzas": [
     {
       "nom": "JAMBON",
-      "dispo": 7,
+      "dispo": 6,
       "bloquee": false,
-      "vertes": 7,
+      "vertes": 6,
       "oranges": 0,
       "rouges": 0
     },
     {
       "nom": "KEBAB",
-      "dispo": 6,
+      "dispo": 5,
       "bloquee": false,
-      "vertes": 6,
+      "vertes": 5,
       "oranges": 0,
       "rouges": 0
     },
@@ -36,6 +36,6 @@
       "rouges": 0
     }
   ],
-  "total": 32,
+  "total": 30,
   "alertes": []
 }
